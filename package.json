@@ -50,7 +50,7 @@
     "npm-pick-manifest": "^9.1.0",
     "ora": "^7.0.1",
     "ssri": "^11.0.0",
-    "tar": "^7.5.22"
+    "tar": "^8.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
